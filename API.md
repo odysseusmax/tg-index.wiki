@@ -1,6 +1,6 @@
 ## Introduction
 * all api endpoints returns data in JSON format.
-* Relative urls in the fields are relative to the baseUrl.
+* Relative urls in the fields are relative to the base url.
 
 ## Status Codes
 
@@ -50,7 +50,8 @@
        "mime_type": String,
        "insight": String,
        "date": String,
-       "size": String,
+       "size": Int,
+       "human_size": String,
        "url": String
      },
   ],
@@ -80,7 +81,8 @@ search: Search query.
   "found": Bool,
   "name": String,
   "file_id": Int,
-  "size": String,
+  "size": Int,
+  "human_size": String,
   "media": Union([Bool, {
     "type": String,
     "image": Bool,
